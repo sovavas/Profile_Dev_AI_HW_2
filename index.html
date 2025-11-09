@@ -1,267 +1,385 @@
 <!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Портфолио профессионального фотографа Василия Иванова. Портретная, свадебная и коммерческая съемка.">
-    <title>Фотограф Василий Иванов | Портфолио</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@300;400;500&family=Montserrat:wght@300;400;500&family=Playfair+Display:wght@400;500;700&display=swap&subset=cyrillic" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    
-</head>
-<body>
-    <!-- Шапка -->
-    <header id="header">
-        <div class="container header-container">
-            <a href="#home" class="logo">ФОТОГРАФ</a>
-            <button class="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false">
-                <i class="fas fa-bars"></i>
-            </button>
-            <nav>
-                <ul id="main-menu">
-                    <li><a href="#home" aria-label="Главная">ГЛАВНАЯ</a></li>
-                    <li><a href="#portfolio" aria-label="Портфолио">РАБОТЫ</a></li>
-                    <li><a href="#about" aria-label="Обо мне">ОБО МНЕ</a></li>
-                    <li><a href="#services" aria-label="Услуги">УСЛУГИ</a></li>
-                    <li><a href="#contact" aria-label="Контакты">КОНТАКТЫ</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Герой-секция -->
-    <section class="hero" id="home" aria-labelledby="hero-title">
-        <div class="hero-bg" role="img" aria-label="Фоновое изображение: пейзаж с горами"></div>
-        <div class="hero-content">
-            <h1 id="hero-title">ВАСИЛИЙ ИВАНОВ</h1>
-            <p class="slogan">Создаю эмоции через кадр</p>
-            <p class="subtitle">Исследуйте мир вдохновляющей фотографии</p>
-            <a href="#portfolio" class="btn" aria-label="Посмотреть портфолио">СМОТРЕТЬ РАБОТЫ</a>
-        </div>
-    </section>
-
-    <!-- Секция "Избранные работы" -->
-    <section class="portfolio" id="portfolio" aria-labelledby="portfolio-title">
-        <div class="container">
-            <h2 class="section-title" id="portfolio-title">ИЗБРАННЫЕ РАБОТЫ</h2>
-            <div class="portfolio-grid">
-                <div class="portfolio-item">
-                    <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80" alt="Черно-белый портрет пожилого мужчины" loading="lazy" decoding="async">
-                    <div class="portfolio-overlay">
-                        <h3>ЧЕРНО-БЕЛЫЙ ПОРТРЕТ</h3>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <img src="https://images.unsplash.com/photo-1758951995614-1a223f1512e4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80" alt="Архитектурная абстракция городского здания" loading="lazy" decoding="async">
-                    <div class="portfolio-overlay">
-                        <h3>АРХИТЕКТУРНАЯ АБСТРАКЦИЯ</h3>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <img src="https://images.unsplash.com/photo-1580651214613-f4692d6d138f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80" alt="Фэшн-фотография модели в красном платье" loading="lazy" decoding="async">
-                    <div class="portfolio-overlay">
-                        <h3>ФЭШН-ФОТОГРАФИЯ</h3>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1287&q=80" alt="Эмоциональный портрет женщины" loading="lazy" decoding="async">
-                    <div class="portfolio-overlay">
-                        <h3>ЭМОЦИОНАЛЬНЫЙ ПОРТРЕТ</h3>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1287&q=80" alt="Свадебный момент обмена кольцами" loading="lazy" decoding="async">
-                    <div class="portfolio-overlay">
-                        <h3>СВАДЕБНЫЙ МОМЕНТ</h3>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1287&q=80" alt="Художественный портрет девушки с цветами" loading="lazy" decoding="async">
-                    <div class="portfolio-overlay">
-                        <h3>ХУДОЖЕСТВЕННЫЙ ПОРТРЕТ</h3>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Секция "Обо мне" -->
-    <section class="about" id="about" aria-labelledby="about-title">
-        <div class="container">
-            <div class="about-content">
-                <h2 class="section-title" id="about-title">ОБО МНЕ</h2>
-                <p>Я профессиональный фотограф с более чем 10-летним опытом работы в различных жанрах фотографии. Моя страсть — запечатлевать моменты, которые рассказывают истории и вызывают эмоции.</p>
-                <p>Специализируюсь на портретной, свадебной и коммерческой фотографии. Работала с известными брендами и публиковалась в ведущих журналах.</p>
-                <p>Мой подход — создание естественных, эмоциональных и художественных снимков, которые будут радовать вас долгие годы.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Секция "Услуги" -->
-    <section class="services" id="services" aria-labelledby="services-title">
-        <div class="container">
-            <h2 class="section-title" id="services-title">УСЛУГИ</h2>
-            <div class="services-grid">
-                <div class="service-item">
-                    <div class="service-icon">
-                        <i class="fas fa-camera" aria-hidden="true"></i>
-                    </div>
-                    <h3>ПОРТРЕТНАЯ СЪЕМКА</h3>
-                    <p>Индивидуальные и семейные портреты в студии или на природе. Создание естественных и эмоциональных образов.</p>
-                </div>
-                <div class="service-item">
-                    <div class="service-icon">
-                        <i class="fas fa-ring" aria-hidden="true"></i>
-                    </div>
-                    <h3>СВАДЕБНАЯ ФОТОГРАФИЯ</h3>
-                    <p>Полное сопровождение вашего особенного дня от подготовки до банкета. Естественные и искренние кадры.</p>
-                </div>
-                <div class="service-item">
-                    <div class="service-icon">
-                        <i class="fas fa-building" aria-hidden="true"></i>
-                    </div>
-                    <h3>КОММЕРЧЕСКАЯ СЪЕМКА</h3>
-                    <p>Фотографии для брендов, каталогов и рекламных кампаний. Профессиональный подход к бизнес-фотографии.</p>
-                </div>
-                <div class="service-item">
-                    <div class="service-icon">
-                        <i class="fas fa-mountain" aria-hidden="true"></i>
-                    </div>
-                    <h3>ПЕЙЗАЖНАЯ ФОТОГРАФИЯ</h3>
-                    <p>Захватывающие природные ландшафты в разное время суток. Искусство запечатления красоты природы.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Секция "Контакты" -->
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-        <div class="container">
-            <h2 class="section-title" id="contact-title">КОНТАКТЫ</h2>
-            <div class="contact-info">
-                <p>EMAIL: HELLO@PHOTOGRAPHER.COM</p>
-                <p>ТЕЛЕФОН: +7 (999) 123-45-67</p>
-            </div>
-            <div class="social-links">
-                <a href="#" aria-label="Instagram">
-                    <i class="fab fa-instagram" aria-hidden="true"></i>
-                </a>
-                <a href="#" aria-label="WhatsApp">
-                    <i class="fab fa-whatsapp" aria-hidden="true"></i>
-                </a>
-                <a href="#" aria-label="Telegram">
-                    <i class="fab fa-telegram" aria-hidden="true"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Футер -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <p>© 2023 ФОТОГРАФ ВАСИЛИЙ ИВАНОВ. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</p>
-            </div>
-            <div class="copyright">
-                <p>САЙТ СОЗДАН С ЛЮБОВЬЮ К ИСКУССТВУ ФОТОГРАФИИ</p>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        // Плавная прокрутка для навигационных ссылок
-        document.querySelectorAll('nav a, .btn').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                
-                if (targetElement) {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 80,
-                        behavior: 'smooth'
-                    });
-                }
-                
-                // Закрыть мобильное меню после клика
-                document.getElementById('main-menu').classList.remove('show');
-                
-                // Обновить активную ссылку
-                updateActiveLink(targetId);
-            });
-        });
-
-        // Изменение шапки при прокрутке
-        window.addEventListener('scroll', function() {
-            const header = document.getElementById('header');
-            if (window.scrollY > 50) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
-            }
-            
-            // Обновление активной ссылки при прокрутке
-            updateActiveLinkOnScroll();
-        });
-
-        // Мобильное меню
-        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-        const navMenu = document.getElementById('main-menu');
-
-        mobileMenuBtn.addEventListener('click', function() {
-            navMenu.classList.toggle('show');
-            const isOpen = navMenu.classList.contains('show');
-            mobileMenuBtn.setAttribute('aria-expanded', isOpen);
-            // Изменить иконку при открытии/закрытии меню
-            const icon = mobileMenuBtn.querySelector('i');
-            if (isOpen) {
-                icon.classList.remove('fa-bars');
-                icon.classList.add('fa-times');
-                mobileMenuBtn.setAttribute('aria-label', 'Закрыть меню');
-            } else {
-                icon.classList.remove('fa-times');
-                icon.classList.add('fa-bars');
-                mobileMenuBtn.setAttribute('aria-label', 'Открыть меню');
-            }
-        });
-
-        // Обновление активной ссылки в навигации
-        function updateActiveLink(targetId) {
-            // Убрать класс active у всех ссылок
-            document.querySelectorAll('nav a').forEach(link => {
-                link.classList.remove('active');
-            });
-            
-            // Добавить класс active для текущей ссылки
-            const activeLink = document.querySelector(`nav a[href="${targetId}"]`);
-            if (activeLink) {
-                activeLink.classList.add('active');
-            }
-        }
-
-        // Обновление активной ссылки при прокрутке
-        function updateActiveLinkOnScroll() {
-            const sections = document.querySelectorAll('section');
-            const scrollPos = window.scrollY + 100;
-            
-            sections.forEach(section => {
-                const top = section.offsetTop;
-                const bottom = top + section.offsetHeight;
-                const id = section.getAttribute('id');
-                
-                if (scrollPos >= top && scrollPos <= bottom) {
-                    updateActiveLink(`#${id}`);
-                }
-            });
-        }
-
-        // Инициализация активной ссылки при загрузке страницы
-        document.addEventListener('DOMContentLoaded', function() {
-            updateActiveLinkOnScroll();
-        });
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio - Photographer Name</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#19a1e6",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111c21",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
     </script>
-</body>
-</html>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center">
+<div class="layout-content-container flex flex-col w-full">
+<header class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200/50 dark:border-white/10 px-4 sm:px-8 md:px-16 lg:px-24 py-4 backdrop-blur-md bg-background-light/80 dark:bg-background-dark/80">
+<div class="flex items-center gap-4 text-gray-800 dark:text-white">
+<div class="size-5">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Имя Фотографа</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#home">Главная</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#portfolio">Портфолио</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#services">Услуги</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#about">Обо мне</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#contact">Контакты</a>
+</div>
+</nav>
+<button class="text-gray-800 dark:text-white ml-4" id="theme-toggle-btn" aria-label="Переключить тему">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+<button class="md:hidden text-gray-800 dark:text-white" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<nav class="mobile-nav hidden absolute top-full left-0 w-full bg-background-light dark:bg-background-dark border-t border-gray-200/50 dark:border-white/10 md:hidden">
+<ul class="flex flex-col py-4">
+<li><a href="#home" class="block px-4 py-2 text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">Главная</a></li>
+<li><a href="#portfolio" class="block px-4 py-2 text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">Портфолио</a></li>
+<li><a href="#services" class="block px-4 py-2 text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">Услуги</a></li>
+<li><a href="#about" class="block px-4 py-2 text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">Обо мне</a></li>
+<li><a href="#contact" class="block px-4 py-2 text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">Контакты</a></li>
+</ul>
+</nav>
+</header>
+<main class="flex-grow pt-20">
+<section class="relative" id="home">
+<div class="flex min-h-[calc(100vh-80px)] flex-col gap-6 bg-cover bg-center bg-no-repeat items-center justify-center p-4 text-center" data-alt="A dramatic black and white portrait of a person looking thoughtfully into the distance, representing the photographer's style." style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_u6__R_tr7AOe67cXz6MJxPMoZQHqoC2hKGBP6fa8gXWQIyaUekrHr5ZfSRjTgwb8HKfkW0BK4-XNuxRHcET7Pt1RmkS5NBlkBR8xH7P3T8Cn7kQ8yvPQn4McMcjNol3jjC0tQUMJgxtkNNSH0SVsj4GOOnuIflW5Lt8ROKEmgwzHfmreEN0SbdjJF5bAL7imx1WHmkmejt_tLzHJZQI3zPEn36uWwOBEcCj8SUToTblUQtyIQENFIvnz7o0ipI-vxiAH5A52sMjH");'>
+<div class="flex flex-col gap-4">
+<h1 class="text-white text-5xl sm:text-6xl md:text-7xl font-black leading-tight tracking-[-0.033em]">
+                                        Имя Фотографа
+                                    </h1>
+<h2 class="text-white text-lg sm:text-xl font-normal leading-normal">Создаю эмоции через кадр</h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105">
+<span class="truncate">Смотреть портфолио</span>
+</button>
+</div>
+</section>
+<section class="py-16 sm:py-24 px-4 sm:px-8" id="portfolio">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-gray-800 dark:text-white text-3xl sm:text-4xl font-bold leading-tight tracking-[-0.015em] text-center pb-12">Избранные работы</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="group relative overflow-hidden rounded-lg transition-all duration-300 ease-in-out hover:shadow-2xl hover:scale-105">
+<img class="bg-cover bg-center w-full h-full object-cover aspect-square" data-alt="A candid black and white photo of a smiling couple on their wedding day." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD30SxFwhylUfaXypJAsbvbGCeYzXhzb2YcYu6FzKtPyoetkjIgytU_TXJ456zIS0wHTnULIbj71BIuqBw5uahgzEuWR8YYM-ge1kftV-j70qxuNQtpqhXqlSJgJ4_8dSM-1ooN2HAfbHtRNd-ABLwIklOa3GwSd7hrx1nW0U2nw33re1jrJRweZIgrHT4JvdGrfncrdu_nxqrvrW42FE8WMbkHvP6JKXFDQabgtIFKUFNQ_c9O9SNs8J4UtelQgus3GpRNoQUmxJjL"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<p class="text-white text-xl font-bold leading-tight">Свадебный день</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg transition-all duration-300 ease-in-out hover:shadow-2xl hover:scale-105">
+<img class="bg-cover bg-center w-full h-full object-cover aspect-square" data-alt="A striking studio portrait of a woman with dramatic lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWAx3RtFUed9yp7wk0cTM9u3M3fGCYhhu8yF5xlTcyzstt-WaOKR_fJ-WcIq5Ay8QfnFWzM-V56CqvBfFgDyfknrmBuRD5wPVBf3Jhwae57ggtNCEjBq7CuJzEAUh8vw_Fvb-MG56jzRSWvcuXN6bV9i9snVPeaob9dyx2MeTsx0ZJkIjMw5j-OyG8qvKDfkuINex6hoGiLNARPDF8GoPFKz7vv3JZlr5iPyglCriqp8aqtSmMmQEZAXsgJj8qf4PYcnPhJN1s-vaz"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<p class="text-white text-xl font-bold leading-tight">Портретная съемка</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg transition-all duration-300 ease-in-out hover:shadow-2xl hover:scale-105">
+<img class="bg-cover bg-center w-full h-full object-cover aspect-square" data-alt="A beautiful cityscape captured during the blue hour at dusk." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvMnORnGhyjvrAsjRLfXrdi3mQfZf6_9JP682PUUVH2cQUmEfYmywfm61q2wiadNE517ue8cPXwd4qI95i8XeOzIhToc96BFPUbO5J5VOHOgMeSuaFW14FD867WGDR7H7o-q1TD0ZUgrKRedKErzRs8VFRhCFlXHociqylmlOt8K5iDx3BVMr4pNc0TpN9NV4bWXzUggS5wZeVLntxUQB1QlansOmTXSGChtBfu3c3uurbjY4q8-i2U8QP7H2dAeUiWgVKj46JEzwI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<p class="text-white text-xl font-bold leading-tight">Городской пейзаж</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg transition-all duration-300 ease-in-out hover:shadow-2xl hover:scale-105">
+<img class="bg-cover bg-center w-full h-full object-cover aspect-square" data-alt="A serene landscape photo of mountains reflected in a calm lake." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQn_vgNbuPtrJSvfKZ6ZYdgNR9wJrnGQn26IVpvAZlshvg3ZMX8WkmToZsqlU9bYFptkoys_0QQEqtX1f0XL4tGlE3t6xLBafqjUUED1OtE722SUu2-geHqjlo08WDii3kLQGdVLpL7z3dI44Wzg__hN1bepu_ANRKovZuVScadP68klECqBcanBJ9nCtHal58ChMD2qU9LVJnyNrqVzvsicqbFJc2tucgkZV2TDMqfDE4qLePX3DF6w1MwVfR6fERFZmSyfggzGEs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<p class="text-white text-xl font-bold leading-tight">Красота природы</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg transition-all duration-300 ease-in-out hover:shadow-2xl hover:scale-105">
+<img class="bg-cover bg-center w-full h-full object-cover aspect-square" data-alt="A professional headshot of a businessman in a modern office." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv-m6YN6wrE8_1E4N9KhMVAE9ElUfB5exQgn0A73PBWde-9m_XEeb4hHbp_b1010B7yCQ1T64E0wfU0z953nGpg9KFZdntMeJW69F308V1MgCfEe0afuQY6Tg746GGffEC98MK7W1c_F_k4ntMOegg8lnJaP3EuVgV0NaHUeC301F_QQ5tuZ2jAxuD99MtAZDzrKXZHLG7zkoU0ewVuiGWvbMJRtK854XR0_AvLkRSrLQR4dKodx1pkKFtqkAjAFDmSh_VZtETwgtW"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<p class="text-white text-xl font-bold leading-tight">Бизнес-портрет</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg transition-all duration-300 ease-in-out hover:shadow-2xl hover:scale-105">
+<img class="bg-cover bg-center w-full h-full object-cover aspect-square" data-alt="An energetic photo from a live music event, capturing the performer and the crowd." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZxlA5Ptn1lT2q1BOAskLBIMzB7f_Hm4uWayJjjDlB342LMs8XVgE9rRs0kJ0aiT671wr8b6pcwgLJQlpv-Ul4i-QzCF88QFpqpDytlZGN0wFhS8pcrjOls-ppF4tbMZGhA1vr7s1tuUGbO34mqpwzp3jpajJbpqj3rJYqNoYnnfB4GpAhNavaNkYytL13P0hAK4iaSN_yi9MjtIejtDHHzkBRayr8HngrVJdMFnUXZfME4U1dG36awZJnEksL7u6wbgCtje0ZQ3Hl"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<p class="text-white text-xl font-bold leading-tight">Репортажная съемка</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-24 px-4 sm:px-8" id="services">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-gray-800 dark:text-white text-3xl sm:text-4xl font-bold leading-tight tracking-[-0.015em] text-center pb-12">Услуги</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div class="flex flex-col gap-4 p-6 bg-white dark:bg-gray-800 rounded-lg shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105 hover:-translate-y-2">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0 w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">camera</span>
+</div>
+<div>
+<h3 class="text-xl font-bold text-gray-800 dark:text-white">Портретная съемка</h3>
+<p class="text-gray-600 dark:text-gray-300">Индивидуальные и семейные портреты в студии или на природе.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 p-6 bg-white dark:bg-gray-800 rounded-lg shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105 hover:-translate-y-2">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0 w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">celebration</span>
+</div>
+<div>
+<h3 class="text-xl font-bold text-gray-800 dark:text-white">Свадебная фотография</h3>
+<p class="text-gray-600 dark:text-gray-300">Полное сопровождение вашего особенного дня.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 p-6 bg-white dark:bg-gray-800 rounded-lg shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105 hover:-translate-y-2">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0 w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">business</span>
+</div>
+<div>
+<h3 class="text-xl font-bold text-gray-800 dark:text-white">Коммерческая съемка</h3>
+<p class="text-gray-600 dark:text-gray-300">Фотографии для брендов и рекламных кампаний.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 p-6 bg-white dark:bg-gray-800 rounded-lg shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105 hover:-translate-y-2">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0 w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">landscape</span>
+</div>
+<div>
+<h3 class="text-xl font-bold text-gray-800 dark:text-white">Пейзажная фотография</h3>
+<p class="text-gray-600 dark:text-gray-300">Захватывающие природные ландшафты.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-24 px-4 sm:px-8 bg-gray-50 dark:bg-black/10" id="about">
+<div class="max-w-6xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
+<div class="flex justify-center">
+<img class="rounded-lg w-full max-w-sm h-auto object-cover aspect-[4/5] shadow-lg" data-alt="A professional and friendly portrait of the photographer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVPkH9sWG6yDxHjSH3EcsTQYybWxoiBlVAxzPwYyaXeBxgR1bBBiUqgxCiQTu-CbwSKYb67byzg-s5P-tZANmGZoSwjj7oPwqoXgA5V7KVjLjQakF5hNeDS34gxE5lWXn2j3sHxvZN35zBy4UwI_1COUoav91d3bIM0PMd9GpjkoV2HTt3X9uNbsRfAwzkwcy6iqPxbP7LmK_A79XioXnVhfIH9tPfICoNms3tDv5SsR-VD9yfIelU72qnxwawK8W-x7DMygbQ10tN"/>
+</div>
+<div class="flex flex-col gap-4 text-center md:text-left">
+<h2 class="text-gray-800 dark:text-white text-3xl sm:text-4xl font-bold leading-tight tracking-[-0.015em]">Обо мне</h2>
+<p class="text-gray-600 dark:text-gray-300 text-base sm:text-lg leading-relaxed">
+Привет! Я — [Имя Фотографа], и я верю, что фотография — это не просто картинка, а способ остановить мгновение и сохранить его навсегда. Моя страсть — ловить искренние эмоции, рассказывать истории через объектив и показывать красоту в самых обыденных вещах.
+</p>
+<p class="text-gray-600 dark:text-gray-300 text-base sm:text-lg leading-relaxed">
+С многолетним опытом в портретной, свадебной и репортажной съемке, я выработал свой уникальный подход. Для меня важен не только результат, но и процесс. Я создаю на съемках легкую и доверительную атмосферу, чтобы вы чувствовали себя комфортно и могли быть собой. Давайте вместе создадим что-то прекрасное!
+</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-24 px-4 sm:px-8" id="contact">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-gray-800 dark:text-white text-3xl sm:text-4xl font-bold leading-tight tracking-[-0.015em] text-center pb-12">Контакты</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="flex flex-col gap-6">
+<h3 class="text-xl font-bold text-gray-800 dark:text-white">Свяжитесь со мной</h3>
+<p class="text-gray-600 dark:text-gray-300">EMAIL: адрес@email.com</p>
+<p class="text-gray-600 dark:text-gray-300">ТЕЛЕФОН: +7 999 123-45-67</p>
+<div class="flex gap-4 mt-6">
+<a href="#" class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors">
+<i class="fab fa-instagram text-2xl"></i>
+</a>
+<a href="#" class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors">
+<i class="fab fa-whatsapp text-2xl"></i>
+</a>
+<a href="#" class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors">
+<i class="fab fa-telegram text-2xl"></i>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<form class="flex flex-col gap-4">
+<div>
+<input type="text" placeholder="Ваше имя" class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary">
+</div>
+<div>
+<input type="email" placeholder="Ваш email" class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary">
+</div>
+<div>
+<textarea placeholder="Ваше сообщение" rows="5" class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary resize-none"></textarea>
+</div>
+<button type="submit" class="px-6 py-3 bg-primary text-white font-bold rounded-lg hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105">
+Отправить сообщение
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Модальное окно для просмотра фото -->
+<div id="image-modal" class="fixed inset-0 bg-black bg-opacity-90 flex items-center justify-center z-50 hidden">
+<div class="relative max-w-4xl max-h-full p-4">
+<span id="close-modal" class="absolute top-0 right-0 text-white text-4xl cursor-pointer hover:text-primary transition-colors">&times;</span>
+<img id="modal-image" src="" alt="" class="max-w-full max-h-full object-contain">
+<p id="modal-caption" class="text-white text-center mt-4 text-lg"></p>
+</div>
+</div>
+</main>
+<footer class="bg-gray-100 dark:bg-black/20 flex flex-col gap-8 px-5 py-12 text-center">
+<div class="max-w-6xl mx-auto w-full">
+<div class="flex flex-col md:flex-row items-center justify-center md:justify-around gap-6 text-gray-600 dark:text-gray-400">
+<a class="hover:text-primary dark:hover:text-primary transition-colors text-base font-normal leading-normal min-w-40" href="#home">Главная</a>
+<a class="hover:text-primary dark:hover:text-primary transition-colors text-base font-normal leading-normal min-w-40" href="#portfolio">Портфолио</a>
+<a class="hover:text-primary dark:hover:text-primary transition-colors text-base font-normal leading-normal min-w-40" href="#services">Услуги</a>
+<a class="hover:text-primary dark:hover:text-primary transition-colors text-base font-normal leading-normal min-w-40" href="#about">Обо мне</a>
+<a class="hover:text-primary dark:hover:text-primary transition-colors text-base font-normal leading-normal min-w-40" href="#contact">Контакты</a>
+</div>
+<div class="flex flex-wrap justify-center gap-6 my-8">
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<svg class="feather feather-instagram" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+</a>
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<svg class="feather feather-message-circle" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+</a>
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<svg class="feather feather-send" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><line x1="22" x2="11" y1="2" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+</a>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">© 2024 Имя Фотографа. Все права защищены.<br/>Email: адрес@email.com | Телефон: +7 999 123-45-67</p>
+</div>
+</footer>
+<script>
+// Мобильное меню
+const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+const mobileNav = document.querySelector('.mobile-nav');
+
+mobileMenuBtn.addEventListener('click', () => {
+    mobileNav.classList.toggle('hidden');
+    const icon = mobileMenuBtn.querySelector('span');
+    if (mobileNav.classList.contains('hidden')) {
+        icon.textContent = 'menu';
+    } else {
+        icon.textContent = 'close';
+    }
+});
+
+// Плавная прокрутка
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+        // Закрыть мобильное меню после клика
+        mobileNav.classList.add('hidden');
+        const icon = mobileMenuBtn.querySelector('span');
+        icon.textContent = 'menu';
+    });
+});
+
+// Модальное окно для фото
+const modal = document.getElementById('image-modal');
+const modalImg = document.getElementById('modal-image');
+const modalCaption = document.getElementById('modal-caption');
+const closeModal = document.getElementById('close-modal');
+
+document.querySelectorAll('.group').forEach(item => {
+    item.addEventListener('click', function() {
+        const img = this.querySelector('img');
+        const caption = this.querySelector('p').textContent;
+        modalImg.src = img.src;
+        modalImg.alt = img.alt;
+        modalCaption.textContent = caption;
+        modal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+    });
+});
+
+closeModal.addEventListener('click', () => {
+    modal.classList.add('hidden');
+    document.body.style.overflow = 'auto';
+});
+
+modal.addEventListener('click', (e) => {
+    if (e.target === modal) {
+        modal.classList.add('hidden');
+        document.body.style.overflow = 'auto';
+    }
+});
+
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        modal.classList.add('hidden');
+        document.body.style.overflow = 'auto';
+    }
+});
+
+// Переключение темы
+const themeToggleBtn = document.getElementById('theme-toggle-btn');
+const html = document.documentElement;
+
+themeToggleBtn.addEventListener('click', () => {
+    const icon = themeToggleBtn.querySelector('span');
+    if (html.classList.contains('dark')) {
+        html.classList.remove('dark');
+        icon.textContent = 'dark_mode';
+        localStorage.setItem('theme', 'light');
+    } else {
+        html.classList.add('dark');
+        icon.textContent = 'light_mode';
+        localStorage.setItem('theme', 'dark');
+    }
+});
+
+// Загрузка сохраненной темы
+const savedTheme = localStorage.getItem('theme');
+if (savedTheme === 'light') {
+    html.classList.remove('dark');
+    themeToggleBtn.querySelector('span').textContent = 'dark_mode';
+} else if (savedTheme === 'dark') {
+    html.classList.add('dark');
+    themeToggleBtn.querySelector('span').textContent = 'light_mode';
+}
+
+// Параллакс-эффект
+window.addEventListener('scroll', () => {
+    const scrolled = window.pageYOffset;
+    const heroBg = document.querySelector('#home div[style*="background-image"]');
+    if (heroBg) {
+        heroBg.style.transform = `translateY(${scrolled * 0.5}px)`;
+    }
+});
+</script>
+</div>
+</div>
+</div>
+</div>
+</body></html>
